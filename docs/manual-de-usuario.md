@@ -14,7 +14,7 @@ Requisitos previos\- Acceso a la aplicación web (URL del frontend)
 - Credenciales de usuario (usuario/password) o instrucciones para login con OAuth
 - Permisos según rol para las secciones que requieran privilegios de administración
 
-Acceso y autenticación\1. URL de acceso: <URL_DEL_FRONTEND> (reemplazar por la URL pública o del entorno de pruebas).
+Acceso y autenticación\1. URL de acceso: https://app.solucionesintegrales-juri.com (reemplazar por la URL pública o del entorno de pruebas).
 2. Login:
    - Ingrese su correo/usuario y contraseña en la pantalla de inicio de sesión.
    - Si la instalación usa OAuth, haga clic en 'Iniciar sesión con OAuth' y siga el flujo de autorización.
